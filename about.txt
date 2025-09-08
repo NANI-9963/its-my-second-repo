@@ -1,0 +1,3 @@
+NAME  : Nani
+COURSE: Bsc-computers
+i have learened github with devops
